@@ -121,6 +121,7 @@ const filterWorkers = () =>{
         (item,index)=>{
             return item.salary >= 50000
         })
+        
         console.log(lessThanOther);
         
 }
@@ -131,6 +132,7 @@ const sumSalary=()=>{
         (a,item)=> item.salary + a ),0)
     //      document.getElementById('totalSalary').innerHTML +=`₦{totalSalary}`;
     // };`
+    salarySum.innerHTML += `₦${totalSalary}` 
          
 }
  sumSalary()
@@ -158,8 +160,3 @@ const searchEmployee = () => {
 
 
 filterWorkers()
-
-
-
-
-
