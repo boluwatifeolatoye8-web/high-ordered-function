@@ -1,0 +1,460 @@
+:root {
+    color-scheme: dark;
+    font-family: "DM Sans", sans-serif;
+    color: #e8eafa;
+    background: #0b1126;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-optical-sizing: auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 84% 0%, rgba(115, 84, 214, 0.22), transparent 34rem),
+        radial-gradient(ellipse at 8% 100%, rgba(35, 57, 118, 0.18), transparent 30rem),
+        #0b1126;
+}
+
+.app-shell {
+    width: min(1120px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.topbar {
+    height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    border-bottom: 1px solid rgba(166, 177, 222, 0.12);
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    color: #f0efff;
+    text-decoration: none;
+}
+
+.brand-mark {
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: linear-gradient(145deg, #7656df, #5740bd);
+    box-shadow: 0 5px 12px rgba(94, 67, 196, 0.24);
+    color: #fff;
+    font: 800 17px "Manrope", sans-serif;
+}
+
+.brand-name {
+    font: 800 18px "Manrope", sans-serif;
+    letter-spacing: -0.8px;
+}
+
+.brand-period {
+    color: #7656df;
+}
+
+.search-box {
+    width: min(390px, 42vw);
+    height: 42px;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 12px;
+    border: 1px solid #303957;
+    border-radius: 9px;
+    background: #141d38;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.search-box:focus-within {
+    border-color: #9a7af1;
+    box-shadow: 0 0 0 3px rgba(118, 86, 223, 0.2);
+}
+
+.search-box svg {
+    width: 17px;
+    height: 17px;
+    flex: 0 0 auto;
+    stroke: #a99ae6;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+}
+
+.search-box input {
+    width: 100%;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #f1f0ff;
+    font: 400 13px "DM Sans", sans-serif;
+}
+
+.search-box input::placeholder {
+    color: #929dbd;
+}
+
+.topbar-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #b0b9d3;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.status-dot,
+.directory-badge > span,
+.footer-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #a58aff;
+}
+
+.page-intro {
+    min-height: 218px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.eyebrow {
+    margin: 0 0 13px;
+    color: #b7a4ff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.page-intro .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.page-intro .eyebrow span {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: #9c7cf2;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 10px;
+    color: #f1efff;
+    font: 700 clamp(28px, 4vw, 36px)/1.2 "Manrope", sans-serif;
+    letter-spacing: -1.5px;
+}
+
+.intro-copy {
+    margin: 0;
+    color: #a5afcc;
+    font-size: 14px;
+}
+
+.intro-decoration {
+    width: 190px;
+    height: 140px;
+    position: relative;
+    margin-right: 50px;
+}
+
+.orb {
+    position: absolute;
+    display: block;
+    border-radius: 50%;
+}
+
+.orb-one {
+    width: 112px;
+    height: 112px;
+    top: 14px;
+    left: 36px;
+    border: 1px solid rgba(153, 126, 238, 0.3);
+    background: linear-gradient(145deg, rgba(131, 105, 228, 0.2), rgba(151, 129, 238, 0.035));
+}
+
+.orb-two {
+    width: 72px;
+    height: 72px;
+    top: 34px;
+    left: 56px;
+    background: linear-gradient(145deg, rgba(120, 91, 220, 0.32), rgba(120, 91, 220, 0.08));
+}
+
+.orb-three {
+    width: 14px;
+    height: 14px;
+    top: 18px;
+    left: 136px;
+    background: #b49bff;
+    box-shadow: 0 0 0 7px rgba(148, 125, 228, 0.16);
+}
+
+.directory-card {
+    overflow: hidden;
+    border: 1px solid #2b3554;
+    border-radius: 12px;
+    background: #131c36;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.2);
+}
+
+.card-heading {
+    min-height: 94px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 26px;
+}
+
+.card-eyebrow {
+    margin-bottom: 5px;
+    color: #929dbb;
+    font-size: 9px;
+    letter-spacing: 1.3px;
+}
+
+h2 {
+    margin-bottom: 0;
+    color: #f0efff;
+    font: 700 17px "Manrope", sans-serif;
+    letter-spacing: -0.35px;
+}
+
+.directory-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    border: 1px solid #473b73;
+    border-radius: 20px;
+    background: #211d42;
+    color: #c5b7ff;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.directory-badge > span {
+    width: 6px;
+    height: 6px;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+thead {
+    background: #202747;
+}
+
+thead th {
+    height: 43px;
+    padding: 0 20px;
+    color: #c1badf;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.55px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+thead th:first-child,
+tbody td:first-child {
+    width: 68px;
+    padding-left: 26px;
+    color: #929dbb;
+}
+
+tbody tr {
+    border-bottom: 1px solid #29334f;
+    transition: background-color 140ms ease;
+}
+
+tbody tr:last-child {
+    border-bottom: 0;
+}
+
+tbody tr:hover {
+    background: #1b2342;
+}
+
+tbody td,
+tbody th {
+    height: 61px;
+    padding: 0 20px;
+    color: #b5bfd8;
+    font-size: 13px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+tbody th {
+    color: #f1efff;
+    font-weight: 600;
+}
+
+tbody td:nth-child(4) {
+    color: #c1b2fa;
+}
+
+tbody td:last-child {
+    color: #dfd9ff;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.card-footer {
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 0 26px;
+    border-top: 1px solid #29334f;
+    color: #929dbb;
+    font-size: 10px;
+}
+
+.card-footer > span:first-child {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.footer-dot {
+    width: 5px;
+    height: 5px;
+    background: #a58aff;
+}
+
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 23px 2px 28px;
+    color: #8490b0;
+    font-size: 10px;
+}
+
+.footer-separator {
+    padding: 0 5px;
+    color: #ab9aeb;
+}
+
+@media (max-width: 680px) {
+    .app-shell {
+        width: min(100% - 36px, 540px);
+    }
+
+    .topbar {
+        height: auto;
+        min-height: 76px;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px 0;
+    }
+
+    .search-box {
+        order: 3;
+        width: 100%;
+    }
+
+    .topbar-note {
+        margin-left: auto;
+        font-size: 11px;
+    }
+
+    .page-intro {
+        min-height: 190px;
+    }
+
+    .intro-decoration {
+        position: absolute;
+        right: -85px;
+        opacity: 0.7;
+    }
+
+    .page-intro > div:first-child {
+        position: relative;
+        z-index: 1;
+    }
+
+    .intro-copy {
+        max-width: 280px;
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .card-heading {
+        min-height: 84px;
+        padding: 18px;
+    }
+
+    thead th,
+    tbody td,
+    tbody th {
+        padding-right: 15px;
+        padding-left: 15px;
+    }
+
+    thead th:first-child,
+    tbody td:first-child {
+        padding-left: 18px;
+    }
+
+    .card-footer {
+        padding: 0 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .app-shell {
+        width: calc(100% - 28px);
+    }
+
+    .topbar-note {
+        font-size: 10px;
+    }
+
+    .directory-badge {
+        padding: 6px 8px;
+        font-size: 10px;
+    }
+
+    .page-footer {
+        font-size: 9px;
+    }
+}

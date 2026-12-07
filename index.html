@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10172b">
+    <title>People Directory</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="app-shell">
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Northstar home">
+                <span class="brand-mark" aria-hidden="true">N</span>
+                <span class="brand-name">northstar<span class="brand-period">.</span></span>
+            </a>
+
+            <label class="search-box">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+                    <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                    <path d="m16 16 4.2 4.2"></path>
+                </svg>
+                <input  id="search" oninput="searchEmployee()"
+                type="search" placeholder="Search employees..." aria-label="Search employees">
+            </label>
+       
+            <div class="topbar-note">
+                <span class="status-dot" aria-hidden="true"></span>
+                People operations
+            </div>
+        </header>
+
+        <section class="page-intro" aria-labelledby="page-title">
+            <div>
+                <p class="eyebrow"><span></span> YOUR WORKSPACE</p>
+                <h1 id="page-title">People, at a glance.</h1>
+                <p class="intro-copy">A clear view of the people who make great work happen.</p>
+            </div>
+            <div class="intro-decoration" aria-hidden="true">
+                <span class="orb orb-one"></span>
+                <span class="orb orb-two"></span>
+                <span class="orb orb-three"></span>
+            </div>
+        </section>
+
+        <section class="directory-card" aria-labelledby="directory-title">
+            <div class="card-heading">
+                <div>
+                    <p class="eyebrow card-eyebrow">OVERVIEW</p>
+                    <h2 id="directory-title">Employee directory</h2>
+                </div>
+                <span class="directory-badge"><span></span> Team directory</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">S/N</th>
+                            <th scope="col">First name</th>
+                            <th scope="col">Last name</th>
+                            <th scope="col">Email</th>
+                            <th scope="col">Age</th>
+                            <th scope="col">Salary</th>
+                        </tr>
+                    </thead>
+                    <tbody id="display"></tbody>
+                    <tbody>
+                        <tr>
+                            <th>Total salary</th>
+                            <th></th>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="card-footer">
+                <span><span class="footer-dot"></span> Employee information</span>
+                <span>Private workspace</span>
+            </div>
+        </section>
+        <h3 id="totalSalary"></h3>
+
+        <footer class="page-footer">
+            <span>Northstar <span class="footer-separator">/</span> People workspace</span>
+            <span>Thoughtfully organized.</span>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
